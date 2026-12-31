@@ -40,8 +40,6 @@ The program writes its files next to the input:
 | `.ent` | Labels this file offers to other files |
 | `.ext` | Places where this file uses labels from other files |
 
-Delete these files before assembling the same source again, because the program adds to existing files instead of replacing them.
-
 ## Example
 
 Two instructions from `examples/meantToSucceed.as`, where `aaa` is a data label:
